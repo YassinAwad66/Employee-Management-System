@@ -14,7 +14,6 @@ public class DepartmentManager {
     private FileHandler fileHandler;
 
     public DepartmentManager(FileHandler fileHandler) {
-
         this.fileHandler = fileHandler;
         departments = new ArrayList<>();
     }

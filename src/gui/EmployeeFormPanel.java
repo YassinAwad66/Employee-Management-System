@@ -230,9 +230,9 @@ public class EmployeeFormPanel extends JPanel {
             throw new ValidationException("Department manager is not initialized.");
 
         int i = Validator.parseId(getEmployeeId());
-        String n = Validator.requireLettersOnly(getEmployeeName(), "Full Name");
+        String n = Validator.requireName(getEmployeeName(), "Full Name");
         int a = Validator.parseAge(getAge());
-        String p = Validator.requireLettersOnly(getJobTitle(), "Job Position");
+        String p = Validator.requireName(getJobTitle(), "Job Position");
         String d = Validator.requireValidDepartment(getDepartment(), dm);
         String t = Validator.requireSupportedType(getEmployeeType());
 
