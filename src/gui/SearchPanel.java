@@ -5,7 +5,7 @@ import javax.swing.*;
 import java.util.List;
 import service.*;
 import model.*;
-
+import gui.ThemeDialog;
 public class SearchPanel extends JPanel {
 
     private EmployeeManager employeeManager;
@@ -106,7 +106,7 @@ public class SearchPanel extends JPanel {
         String searchBy = (String) cmbSearchBy.getSelectedItem();
         String searchText = txtSearch.getText().trim();
         if (searchText.isEmpty()) {
-            JOptionPane.showMessageDialog(this, "Please enter a search term.", "Error", JOptionPane.ERROR_MESSAGE);
+            ThemeDialog.showError(this, "Please enter a search term.");
             return;
         }
         List<Employee> results;
@@ -117,7 +117,7 @@ public class SearchPanel extends JPanel {
                     Employee emp = employeeManager.findById(id);
                     results = emp != null ? List.of(emp) : List.of();
                 } catch (NumberFormatException ex) {
-                    JOptionPane.showMessageDialog(this, "Please enter a valid ID.", "Error", JOptionPane.ERROR_MESSAGE);
+                    ThemeDialog.showError(this, "Please enter a valid ID.");
                     return;
                 }
                 break;
@@ -131,7 +131,7 @@ public class SearchPanel extends JPanel {
                 results = List.of();
         }
         if (results.isEmpty()) {
-            JOptionPane.showMessageDialog(this, "No matching employee found");
+            ThemeDialog.showError(this, "No matching employee found");
         }
         tableModel.setEmployees(results);
     }

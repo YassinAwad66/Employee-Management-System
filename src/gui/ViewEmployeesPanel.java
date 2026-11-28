@@ -4,6 +4,7 @@ import java.awt.*;
 import javax.swing.*;
 import service.*;
 import model.*;
+import gui.ThemeDialog;
 
 public class ViewEmployeesPanel extends JPanel {
     private JTable employeeTable;
@@ -109,24 +110,26 @@ public class ViewEmployeesPanel extends JPanel {
     }
 
     public void refreshTable() {
+        tableModel.setEmployees(employeeManager.getAllEmployees());
+        departmentFilter.setSelectedIndex(0);
         handleFilter();
     }
 
     public void handleDelete() {
         int selectedRow = employeeTable.getSelectedRow();
         if (selectedRow == -1) {
-            JOptionPane.showMessageDialog(this, "Please select an employee first.");
+            ThemeDialog.showError(this, "Please select an employee to delete.");
             return;
         }
         Employee emp = tableModel.getEmployeeAt(selectedRow);
-        int confirm = JOptionPane.showConfirmDialog(this, "Are you sure you want to delete " + emp.getFullName() + "?",
-                "Confirm Delete", JOptionPane.YES_NO_OPTION);
-        if (confirm == JOptionPane.YES_OPTION) {
+        boolean confirm = ThemeDialog.showConfirm(this, "Are you sure you want to delete " + emp.getFullName() + "?",
+                "Confirm Delete");
+        if (confirm){
             boolean deleted = false;
             try {
                 deleted = employeeManager.deleteEmployee(emp.getId());
             } catch (java.io.IOException ex) {
-                JOptionPane.showMessageDialog(this, "Error deleting employee: " + ex.getMessage());
+                ThemeDialog.showError(this, "Error deleting employee: " + ex.getMessage());
                 return;
             }
             if (deleted) {
@@ -135,7 +138,7 @@ public class ViewEmployeesPanel extends JPanel {
                     onChanged.run();
                 }
             } else {
-                JOptionPane.showMessageDialog(this, "Employee deletion failed.");
+                ThemeDialog.showError(this, "Employee deletion failed.");
             }
         }
     }
