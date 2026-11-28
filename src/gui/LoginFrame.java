@@ -201,19 +201,37 @@ public class LoginFrame extends JFrame {
         String username = txtUsername.getText().trim();
         char[] password = txtPassword.getPassword();
 
-        boolean ok = authService.authenticate(username, password);
-        java.util.Arrays.fill(password, '\0');
+        if (username.isEmpty()) {
+            java.util.Arrays.fill(password, '\0');
+            ThemeDialog.showWarning(this, "Please enter your username.");
+            txtUsername.requestFocus();
+            return;
+        }
+
+        if (password.length == 0) {
+            java.util.Arrays.fill(password, '\0');
+            ThemeDialog.showWarning(this, "Please enter your password.");
+            txtPassword.requestFocus();
+            return;
+        }
+
+        boolean ok = false;
+        try {
+            ok = authService.authenticate(username, password);
+        } finally {
+            java.util.Arrays.fill(password, '\0');
+        }
 
         if (ok) {
             MainFrame main = new MainFrame(employeeManager, departmentManager, authService);
             main.setVisible(true);
             dispose();
-        } else {
-            JOptionPane.showMessageDialog(this, "Invalid username or password",
-                    "Login Failed", JOptionPane.ERROR_MESSAGE);
-            txtPassword.setText("");
-            txtPassword.requestFocus();
+            return;
         }
+
+        ThemeDialog.showError(this, "Invalid username or password.");
+        txtPassword.setText("");
+        txtPassword.requestFocus();
     }
 
     private void handleExit() {

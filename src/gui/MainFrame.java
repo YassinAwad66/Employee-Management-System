@@ -202,7 +202,7 @@ public class MainFrame extends JFrame {
         });
         return button;
     }
-
+    
     // The style shared by all sidebar buttons
     private JButton createSidebarButton(String text, Color textColor) {
         JButton button = new JButton(text);

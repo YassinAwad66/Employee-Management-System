@@ -12,6 +12,7 @@ import javax.swing.table.JTableHeader;
 import model.*;
 import service.*;
 import exception.*;
+import validation.Validator;
 
 public class DepartmentPanel extends JPanel {
 
@@ -198,32 +199,10 @@ public class DepartmentPanel extends JPanel {
         String idText = txtDeptId.getText().trim();
         String name = txtDeptName.getText().trim();
 
-        if (idText.isEmpty() || name.isEmpty()) {
-            showError("Please enter both Department ID and Department Name.");
-            return;
-        }
-        if (name.contains(",")) {
-            showError("Department Name must not contain commas (,).");
-            return;
-        }
-
-        int id;
         try {
-            id = Integer.parseInt(idText);
-        } catch (NumberFormatException ex) {
-            showError("Department ID must be a valid integer.");
-            return;
-        }
-        if (id <= 0) {
-            showError("Department ID must be a positive integer.");
-            return;
-        }
-
-        try {
+            int id = Validator.parseId(idText);
+            name = Validator.requireName(name, "Department Name");
             departmentManager.addDepartment(id, name);
-        } catch (DuplicateEntryException ex) {
-            showError(ex.getMessage());
-            return;
         } catch (ValidationException ex) {
             showError(ex.getMessage());
             return;
@@ -232,8 +211,7 @@ public class DepartmentPanel extends JPanel {
             return;
         }
 
-        JOptionPane.showMessageDialog(this, "Department added successfully!",
-                "Success", JOptionPane.INFORMATION_MESSAGE);
+        ThemeDialog.showSuccess(this, "Department added successfully!");
 
         txtDeptId.setText("");
         txtDeptName.setText("");
@@ -255,10 +233,10 @@ public class DepartmentPanel extends JPanel {
             return;
         }
 
-        int choice = JOptionPane.showConfirmDialog(this,
-                "Delete department \"" + name + "\"?",
-                "Confirm Delete", JOptionPane.YES_NO_OPTION);
-        if (choice != JOptionPane.YES_OPTION) {
+        if (!ThemeDialog.showConfirm(
+                this,
+                "Confirm Delete",
+                "Delete department \"" + name + "\"?")) {
             return;
         }
 
@@ -270,6 +248,7 @@ public class DepartmentPanel extends JPanel {
         }
 
         notifyChanged();
+        ThemeDialog.showSuccess(this, "Department deleted successfully!");
     }
 
     private void notifyChanged() {
@@ -280,7 +259,7 @@ public class DepartmentPanel extends JPanel {
     }
 
     private void showError(String message) {
-        JOptionPane.showMessageDialog(this, message, "Error", JOptionPane.ERROR_MESSAGE);
+        ThemeDialog.showError(this, message);
     }
 
     // ================= CARD DESIGN =================
@@ -379,9 +358,6 @@ public class DepartmentPanel extends JPanel {
 
     // ================= SCROLLABLE PAGE =================
 
-    /**
-     * Follows the window width, fills a tall window, and scrolls in a short one.
-     */
     private static class ScrollablePage extends JPanel implements Scrollable {
 
         @Override
