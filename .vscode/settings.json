@@ -3,7 +3,11 @@
     "java.project.sourcePaths": [
         "src"
     ],
+    "java.project.outputPath": "out",
     "java.project.referencedLibraries": [
         "c:\\Users\\alaae\\Downloads\\Employee-Management-System\\lib\\flatlaf-3.8.jar"
-    ]
+    ],
+    "files.exclude": {
+        "**/*.class": true
+    }
 }
