@@ -24,17 +24,20 @@ public class EmployeeFormPanel extends JPanel {
     private final JTextField salary, bonus, rate, hours;
 
     private final JComboBox<String> department = new JComboBox<>();
-    private final JComboBox<String> type =
-            new JComboBox<>(EmployeeFactory.getSupportedTypes());
+    private final JComboBox<String> type = new JComboBox<>(EmployeeFactory.getSupportedTypes());
 
     private final CardLayout cards = new CardLayout();
     private final JPanel salaryPanel = new JPanel(cards);
 
     // Constructors
 
-    public EmployeeFormPanel() { this(null); }
+    public EmployeeFormPanel() {
+        this(null);
+    }
 
-    public EmployeeFormPanel(DepartmentManager dm) { this(dm, false); }
+    public EmployeeFormPanel(DepartmentManager dm) {
+        this(dm, false);
+    }
 
     public EmployeeFormPanel(DepartmentManager dm, boolean profile) {
         this.dm = dm;
@@ -43,7 +46,7 @@ public class EmployeeFormPanel extends JPanel {
         setLayout(new BorderLayout(0, 15));
         setBackground(BG);
         setBorder(profile ? new EmptyBorder(4, 2, 4, 2)
-                          : new EmptyBorder(20, 20, 20, 20));
+                : new EmptyBorder(20, 20, 20, 20));
 
         id = textField();
         name = textField();
@@ -74,10 +77,12 @@ public class EmployeeFormPanel extends JPanel {
         JPanel main = new JPanel();
         main.setLayout(new BoxLayout(main, BoxLayout.Y_AXIS));
         main.setBackground(BG);
-        if (profile) main.setOpaque(false);
+        if (profile)
+            main.setOpaque(false);
 
         JPanel personal = section(profile
-                ? "01   Personal Information" : "Personal Information");
+                ? "01   Personal Information"
+                : "Personal Information");
 
         addField(personal, "Employee ID", id);
         addField(personal, "Full Name", name);
@@ -87,7 +92,8 @@ public class EmployeeFormPanel extends JPanel {
             addField(personal, "Job Position", position);
 
         JPanel job = section(profile
-                ? "02   Job Details" : "Employment Information");
+                ? "02   Job Details"
+                : "Employment Information");
 
         addField(job, "Department", department);
 
@@ -105,7 +111,7 @@ public class EmployeeFormPanel extends JPanel {
 
         JPanel payment = card();
         payment.setLayout(new BorderLayout(profile ? 0 : 15,
-                                          profile ? 14 : 12));
+                profile ? 14 : 12));
 
         payment.add(label(profile ? "03   Salary Details"
                 : "Salary Information", profile ? 14 : 16, PURPLE),
@@ -113,8 +119,9 @@ public class EmployeeFormPanel extends JPanel {
 
         payment.add(salaryPanel, BorderLayout.CENTER);
 
-        for (JPanel p : new JPanel[]{personal, job, payment}) {
-            if (profile) p.setAlignmentX(Component.LEFT_ALIGNMENT);
+        for (JPanel p : new JPanel[] { personal, job, payment }) {
+            if (profile)
+                p.setAlignmentX(Component.LEFT_ALIGNMENT);
             main.add(p);
 
             if (profile || p != payment)
@@ -174,7 +181,7 @@ public class EmployeeFormPanel extends JPanel {
     }
 
     private JPanel salaryCard(String a, JTextField first,
-                              String b, JTextField second) {
+            String b, JTextField second) {
 
         JPanel panel = new JPanel(new GridLayout(0, profile ? 2 : 1, 12, 12));
         panel.setBackground(WHITE);
@@ -205,7 +212,8 @@ public class EmployeeFormPanel extends JPanel {
         String selected = getDepartment();
         department.removeAllItems();
 
-        if (names == null) return;
+        if (names == null)
+            return;
 
         for (String n : names)
             if (n != null && !n.trim().isEmpty())
@@ -222,9 +230,9 @@ public class EmployeeFormPanel extends JPanel {
             throw new ValidationException("Department manager is not initialized.");
 
         int i = Validator.parseId(getEmployeeId());
-        String n = Validator.requireNotEmpty(getEmployeeName(), "Full Name");
+        String n = Validator.requireLettersOnly(getEmployeeName(), "Full Name");
         int a = Validator.parseAge(getAge());
-        String p = Validator.requireNotEmpty(getJobTitle(), "Job Position");
+        String p = Validator.requireLettersOnly(getJobTitle(), "Job Position");
         String d = Validator.requireValidDepartment(getDepartment(), dm);
         String t = Validator.requireSupportedType(getEmployeeType());
 
@@ -246,20 +254,22 @@ public class EmployeeFormPanel extends JPanel {
     // Load Employee
 
     public void loadEmployee(Employee e) {
-        if (e == null) return;
+        if (e == null)
+            return;
 
         loadEmployeeData(e.getId(), e.getFullName(), e.getAge(),
                 e.getPosition(), e.getDepartmentName(),
                 e.getEmployeeType(), null, null, null, null);
 
-        if (e instanceof FullTimeEmployee) {
-            FullTimeEmployee f = (FullTimeEmployee) e;
-            salary.setText(String.valueOf(f.getBasicSalary()));
-            bonus.setText(String.valueOf(f.getBonus()));
-        } else if (e instanceof PartTimeEmployee) {
-            PartTimeEmployee p = (PartTimeEmployee) e;
-            rate.setText(String.valueOf(p.getHourlyRate()));
-            hours.setText(String.valueOf(p.getHoursWorked()));
+        String first = String.valueOf(e.getSalaryParameter1());
+        String second = String.valueOf(e.getSalaryParameter2());
+
+        if ("Full-Time".equals(e.getEmployeeType())) {
+            salary.setText(first);
+            bonus.setText(second);
+        } else {
+            rate.setText(first);
+            hours.setText(second);
         }
     }
 
@@ -274,10 +284,14 @@ public class EmployeeFormPanel extends JPanel {
         department.setSelectedItem(d);
         type.setSelectedItem(t);
 
-        if (s != null) salary.setText(s.toString());
-        if (b != null) bonus.setText(b.toString());
-        if (r != null) rate.setText(r.toString());
-        if (h != null) hours.setText(h.toString());
+        if (s != null)
+            salary.setText(s.toString());
+        if (b != null)
+            bonus.setText(b.toString());
+        if (r != null)
+            rate.setText(r.toString());
+        if (h != null)
+            hours.setText(h.toString());
 
         showSalary();
     }
@@ -285,8 +299,8 @@ public class EmployeeFormPanel extends JPanel {
     // Clear and Edit
 
     public void clearForm() {
-        for (JTextField f : new JTextField[]{
-                id, name, age, position, salary, bonus, rate, hours})
+        for (JTextField f : new JTextField[] {
+                id, name, age, position, salary, bonus, rate, hours })
             f.setText("");
 
         if (department.getItemCount() > 0)
@@ -305,16 +319,45 @@ public class EmployeeFormPanel extends JPanel {
 
     // Getters
 
-    public String getEmployeeId() { return id.getText().trim(); }
-    public String getEmployeeName() { return name.getText().trim(); }
-    public String getAge() { return age.getText().trim(); }
-    public String getJobTitle() { return position.getText().trim(); }
-    public String getBasicSalary() { return salary.getText().trim(); }
-    public String getBonus() { return bonus.getText().trim(); }
-    public String getHourlyRate() { return rate.getText().trim(); }
-    public String getHoursWorked() { return hours.getText().trim(); }
-    public String getDepartment() { return (String) department.getSelectedItem(); }
-    public String getEmployeeType() { return (String) type.getSelectedItem(); }
+    public String getEmployeeId() {
+        return id.getText().trim();
+    }
+
+    public String getEmployeeName() {
+        return name.getText().trim();
+    }
+
+    public String getAge() {
+        return age.getText().trim();
+    }
+
+    public String getJobTitle() {
+        return position.getText().trim();
+    }
+
+    public String getBasicSalary() {
+        return salary.getText().trim();
+    }
+
+    public String getBonus() {
+        return bonus.getText().trim();
+    }
+
+    public String getHourlyRate() {
+        return rate.getText().trim();
+    }
+
+    public String getHoursWorked() {
+        return hours.getText().trim();
+    }
+
+    public String getDepartment() {
+        return (String) department.getSelectedItem();
+    }
+
+    public String getEmployeeType() {
+        return (String) type.getSelectedItem();
+    }
 
     // UI Helpers
 
