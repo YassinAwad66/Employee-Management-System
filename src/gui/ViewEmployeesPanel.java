@@ -4,7 +4,6 @@ import java.awt.*;
 import javax.swing.*;
 import service.*;
 import model.*;
-import gui.ThemeDialog;
 
 public class ViewEmployeesPanel extends JPanel {
     private JTable employeeTable;

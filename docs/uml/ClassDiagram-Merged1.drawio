@@ -154,7 +154,7 @@
         <mxCell id="updatedEdge35-mult-1" connectable="0" parent="updatedEdge35" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=12;fontStyle=1;fontColor=#A76B2B;labelBackgroundColor=#FFFFFF;" value="0..*" vertex="1">
           <mxGeometry relative="1" x="0.9781818181818182" y="13" as="geometry" />
         </mxCell>
-        <mxCell id="updatedEdge34" edge="1" parent="1" source="LoginFrame" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;exitPerimeter=0;entryPerimeter=0;jumpStyle=arc;jumpSize=8;strokeWidth=1.5;startSize=9;endSize=9;strokeColor=#A76B2B;endArrow=none;endFill=0;exitX=0.8;exitY=0.0;entryX=0.0;entryY=0.38461538461538464;startArrow=diamond;startFill=0;" target="DepartmentManager">
+        <mxCell id="updatedEdge34" edge="1" parent="1" source="LoginFrame" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;exitPerimeter=0;entryPerimeter=0;jumpStyle=arc;jumpSize=8;strokeWidth=1.5;startSize=9;endSize=9;exitX=0.8;exitY=0.0;entryX=0.0;entryY=0.38461538461538464;strokeColor=#28766A;endArrow=open;endFill=0;" target="DepartmentManager">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
               <mxPoint x="600" y="540" />
@@ -167,7 +167,7 @@
         <mxCell id="updatedEdge34-mult-1" connectable="0" parent="updatedEdge34" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=12;fontStyle=1;fontColor=#28766A;labelBackgroundColor=#FFFFFF;" value="1" vertex="1">
           <mxGeometry relative="1" x="0.9775" y="13" as="geometry" />
         </mxCell>
-        <mxCell id="updatedEdge33" edge="1" parent="1" source="MainFrame" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;exitPerimeter=0;entryPerimeter=0;jumpStyle=arc;jumpSize=8;strokeWidth=1.5;startSize=9;endSize=9;strokeColor=#A76B2B;endArrow=none;endFill=0;exitX=0.8333333333333334;exitY=0.0;entryX=0.0;entryY=0.46153846153846156;startArrow=diamond;startFill=0;" target="DepartmentManager">
+        <mxCell id="updatedEdge33" edge="1" parent="1" source="MainFrame" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;exitPerimeter=0;entryPerimeter=0;jumpStyle=arc;jumpSize=8;strokeWidth=1.5;startSize=9;endSize=9;exitX=0.8333333333333334;exitY=0.0;entryX=0.0;entryY=0.46153846153846156;strokeColor=#28766A;endArrow=open;endFill=0;" target="DepartmentManager">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
               <mxPoint x="1160" y="560" />
@@ -180,7 +180,7 @@
         <mxCell id="updatedEdge33-mult-1" connectable="0" parent="updatedEdge33" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=12;fontStyle=1;fontColor=#28766A;labelBackgroundColor=#FFFFFF;" value="1" vertex="1">
           <mxGeometry relative="1" x="0.9709677419354839" y="13" as="geometry" />
         </mxCell>
-        <mxCell id="updatedEdge32" edge="1" parent="1" source="ViewEmployeesPanel" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;exitPerimeter=0;entryPerimeter=0;jumpStyle=arc;jumpSize=8;strokeWidth=1.5;startSize=9;endSize=9;strokeColor=#A76B2B;endArrow=none;endFill=0;exitX=1.0;exitY=0.375;entryX=0.125;entryY=1.0;startArrow=diamond;startFill=0;" target="DepartmentManager">
+        <mxCell id="updatedEdge32" edge="1" parent="1" source="ViewEmployeesPanel" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;exitPerimeter=0;entryPerimeter=0;jumpStyle=arc;jumpSize=8;strokeWidth=1.5;startSize=9;endSize=9;exitX=1.0;exitY=0.375;entryX=0.125;entryY=1.0;strokeColor=#28766A;endArrow=open;endFill=0;" target="DepartmentManager">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
               <mxPoint x="3420" y="1220" />
@@ -195,7 +195,7 @@
         <mxCell id="updatedEdge32-mult-1" connectable="0" parent="updatedEdge32" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=12;fontStyle=1;fontColor=#28766A;labelBackgroundColor=#FFFFFF;" value="1" vertex="1">
           <mxGeometry relative="1" x="0.9697478991596639" y="13" as="geometry" />
         </mxCell>
-        <mxCell id="updatedEdge31" edge="1" parent="1" source="LoginFrame" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;exitPerimeter=0;entryPerimeter=0;jumpStyle=arc;jumpSize=8;strokeWidth=1.5;startSize=9;endSize=9;strokeColor=#A76B2B;endArrow=none;endFill=0;exitX=0.9;exitY=0.0;entryX=0.09523809523809523;entryY=0.0;startArrow=diamond;startFill=0;" target="EmployeeManager">
+        <mxCell id="updatedEdge31" edge="1" parent="1" source="LoginFrame" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;exitPerimeter=0;entryPerimeter=0;jumpStyle=arc;jumpSize=8;strokeWidth=1.5;startSize=9;endSize=9;exitX=0.9;exitY=0.0;entryX=0.09523809523809523;entryY=0.0;strokeColor=#28766A;endArrow=open;endFill=0;" target="EmployeeManager">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
               <mxPoint x="620" y="740" />
@@ -209,7 +209,7 @@
         <mxCell id="updatedEdge31-mult-1" connectable="0" parent="updatedEdge31" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=12;fontStyle=1;fontColor=#28766A;labelBackgroundColor=#FFFFFF;" value="1" vertex="1">
           <mxGeometry relative="1" x="0.9692307692307692" y="13" as="geometry" />
         </mxCell>
-        <mxCell id="updatedEdge30" edge="1" parent="1" source="AddEmployeePanel" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;exitPerimeter=0;entryPerimeter=0;jumpStyle=arc;jumpSize=8;strokeWidth=1.5;startSize=9;endSize=9;strokeColor=#A76B2B;endArrow=none;endFill=0;exitX=0.9166666666666666;exitY=0.0;entryX=0.09523809523809523;entryY=1.0;startArrow=diamond;startFill=0;" target="EmployeeManager">
+        <mxCell id="updatedEdge30" edge="1" parent="1" source="AddEmployeePanel" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;exitPerimeter=0;entryPerimeter=0;jumpStyle=arc;jumpSize=8;strokeWidth=1.5;startSize=9;endSize=9;exitX=0.9166666666666666;exitY=0.0;entryX=0.09523809523809523;entryY=1.0;strokeColor=#28766A;endArrow=open;endFill=0;" target="EmployeeManager">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
               <mxPoint x="1700" y="1760" />
@@ -223,7 +223,7 @@
         <mxCell id="updatedEdge30-mult-1" connectable="0" parent="updatedEdge30" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=12;fontStyle=1;fontColor=#28766A;labelBackgroundColor=#FFFFFF;" value="1" vertex="1">
           <mxGeometry relative="1" x="0.9604395604395605" y="13" as="geometry" />
         </mxCell>
-        <mxCell id="updatedEdge29" edge="1" parent="1" source="DashboardPanel" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;exitPerimeter=0;entryPerimeter=0;jumpStyle=arc;jumpSize=8;strokeWidth=1.5;startSize=9;endSize=9;strokeColor=#A76B2B;endArrow=none;endFill=0;exitX=1.0;exitY=0.5;entryX=0.0625;entryY=0.0;startArrow=diamond;startFill=0;" target="DepartmentManager">
+        <mxCell id="updatedEdge29" edge="1" parent="1" source="DashboardPanel" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;exitPerimeter=0;entryPerimeter=0;jumpStyle=arc;jumpSize=8;strokeWidth=1.5;startSize=9;endSize=9;exitX=1.0;exitY=0.5;entryX=0.0625;entryY=0.0;strokeColor=#28766A;endArrow=open;endFill=0;" target="DepartmentManager">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
               <mxPoint x="3460" y="420" />
@@ -236,7 +236,7 @@
         <mxCell id="updatedEdge29-mult-1" connectable="0" parent="updatedEdge29" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=12;fontStyle=1;fontColor=#28766A;labelBackgroundColor=#FFFFFF;" value="1" vertex="1">
           <mxGeometry relative="1" x="0.9887640449438202" y="13" as="geometry" />
         </mxCell>
-        <mxCell id="updatedEdge28" edge="1" parent="1" source="UpdateEmployeePanel" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;exitPerimeter=0;entryPerimeter=0;jumpStyle=arc;jumpSize=8;strokeWidth=1.5;startSize=9;endSize=9;strokeColor=#A76B2B;endArrow=none;endFill=0;exitX=1.0;exitY=0.375;entryX=0.047619047619047616;entryY=1.0;startArrow=diamond;startFill=0;" target="EmployeeManager">
+        <mxCell id="updatedEdge28" edge="1" parent="1" source="UpdateEmployeePanel" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;exitPerimeter=0;entryPerimeter=0;jumpStyle=arc;jumpSize=8;strokeWidth=1.5;startSize=9;endSize=9;exitX=1.0;exitY=0.375;entryX=0.047619047619047616;entryY=1.0;strokeColor=#28766A;endArrow=open;endFill=0;" target="EmployeeManager">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
               <mxPoint x="2700" y="1560" />
@@ -262,7 +262,7 @@
         <mxCell id="updatedEdge27-mult-1" connectable="0" parent="updatedEdge27" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=12;fontStyle=1;fontColor=#7352A0;labelBackgroundColor=#FFFFFF;" value="1" vertex="1">
           <mxGeometry relative="1" x="0.9506849315068493" y="13" as="geometry" />
         </mxCell>
-        <mxCell id="updatedEdge26" edge="1" parent="1" source="MainFrame" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;exitPerimeter=0;entryPerimeter=0;jumpStyle=arc;jumpSize=8;strokeWidth=1.5;startSize=9;endSize=9;strokeColor=#A76B2B;endArrow=none;endFill=0;exitX=1.0;exitY=0.375;entryX=0.0;entryY=0.16666666666666666;startArrow=diamond;startFill=0;" target="EmployeeManager">
+        <mxCell id="updatedEdge26" edge="1" parent="1" source="MainFrame" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;exitPerimeter=0;entryPerimeter=0;jumpStyle=arc;jumpSize=8;strokeWidth=1.5;startSize=9;endSize=9;exitX=1.0;exitY=0.375;entryX=0.0;entryY=0.16666666666666666;strokeColor=#28766A;endArrow=open;endFill=0;" target="EmployeeManager">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
               <mxPoint x="2660" y="820" />
@@ -289,7 +289,7 @@
         <mxCell id="updatedEdge25-mult-1" connectable="0" parent="updatedEdge25" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=12;fontStyle=1;fontColor=#7352A0;labelBackgroundColor=#FFFFFF;" value="1" vertex="1">
           <mxGeometry relative="1" x="0.9478260869565217" y="13" as="geometry" />
         </mxCell>
-        <mxCell id="updatedEdge24" edge="1" parent="1" source="DashboardPanel" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;exitPerimeter=0;entryPerimeter=0;jumpStyle=arc;jumpSize=8;strokeWidth=1.5;startSize=9;endSize=9;strokeColor=#A76B2B;endArrow=none;endFill=0;exitX=0.9;exitY=1.0;entryX=0.0;entryY=0.05555555555555555;startArrow=diamond;startFill=0;" target="EmployeeManager">
+        <mxCell id="updatedEdge24" edge="1" parent="1" source="DashboardPanel" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;exitPerimeter=0;entryPerimeter=0;jumpStyle=arc;jumpSize=8;strokeWidth=1.5;startSize=9;endSize=9;exitX=0.9;exitY=1.0;entryX=0.0;entryY=0.05555555555555555;strokeColor=#28766A;endArrow=open;endFill=0;" target="EmployeeManager">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
               <mxPoint x="1680" y="840" />
@@ -318,7 +318,7 @@
         <mxCell id="updatedEdge23-mult-1" connectable="0" parent="updatedEdge23" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=12;fontStyle=1;fontColor=#7352A0;labelBackgroundColor=#FFFFFF;" value="1" vertex="1">
           <mxGeometry relative="1" x="0.9841269841269842" y="13" as="geometry" />
         </mxCell>
-        <mxCell id="updatedEdge22" edge="1" parent="1" source="DepartmentPanel" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;exitPerimeter=0;entryPerimeter=0;jumpStyle=arc;jumpSize=8;strokeWidth=1.5;startSize=9;endSize=9;strokeColor=#A76B2B;endArrow=none;endFill=0;exitX=1.0;exitY=0.875;entryX=0.0;entryY=0.07692307692307693;startArrow=diamond;startFill=0;" target="DepartmentManager">
+        <mxCell id="updatedEdge22" edge="1" parent="1" source="DepartmentPanel" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;exitPerimeter=0;entryPerimeter=0;jumpStyle=arc;jumpSize=8;strokeWidth=1.5;startSize=9;endSize=9;exitX=1.0;exitY=0.875;entryX=0.0;entryY=0.07692307692307693;strokeColor=#28766A;endArrow=open;endFill=0;" target="DepartmentManager">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
               <mxPoint x="3420" y="320" />
@@ -332,7 +332,7 @@
         <mxCell id="updatedEdge22-mult-1" connectable="0" parent="updatedEdge22" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=12;fontStyle=1;fontColor=#28766A;labelBackgroundColor=#FFFFFF;" value="1" vertex="1">
           <mxGeometry relative="1" x="0.9841269841269842" y="13" as="geometry" />
         </mxCell>
-        <mxCell id="updatedEdge21" edge="1" parent="1" source="EmployeeManager" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;exitPerimeter=0;entryPerimeter=0;jumpStyle=arc;jumpSize=8;strokeWidth=1.5;startSize=9;endSize=9;strokeColor=#A76B2B;endArrow=none;endFill=0;exitX=1.0;exitY=0.5;entryX=0.0;entryY=0.14285714285714285;startArrow=diamond;startFill=0;" target="FileHandler">
+        <mxCell id="updatedEdge21" edge="1" parent="1" source="EmployeeManager" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;exitPerimeter=0;entryPerimeter=0;jumpStyle=arc;jumpSize=8;strokeWidth=1.5;startSize=9;endSize=9;exitX=1.0;exitY=0.5;entryX=0.0;entryY=0.14285714285714285;strokeColor=#28766A;endArrow=open;endFill=0;" target="FileHandler">
           <mxGeometry relative="1" as="geometry">
             <Array as="points" />
           </mxGeometry>
@@ -343,7 +343,7 @@
         <mxCell id="updatedEdge21-mult-1" connectable="0" parent="updatedEdge21" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=12;fontStyle=1;fontColor=#28766A;labelBackgroundColor=#FFFFFF;" value="1" vertex="1">
           <mxGeometry relative="1" x="0.926530612244898" y="13" as="geometry" />
         </mxCell>
-        <mxCell id="updatedEdge20" edge="1" parent="1" source="EmployeeFormPanel" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;exitPerimeter=0;entryPerimeter=0;jumpStyle=arc;jumpSize=8;strokeWidth=1.5;startSize=9;endSize=9;strokeColor=#A76B2B;endArrow=none;endFill=0;exitX=0.9166666666666666;exitY=0.0;entryX=0.0625;entryY=1.0;startArrow=diamond;startFill=0;" target="DepartmentManager">
+        <mxCell id="updatedEdge20" edge="1" parent="1" source="EmployeeFormPanel" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;exitPerimeter=0;entryPerimeter=0;jumpStyle=arc;jumpSize=8;strokeWidth=1.5;startSize=9;endSize=9;exitX=0.9166666666666666;exitY=0.0;entryX=0.0625;entryY=1.0;strokeColor=#28766A;endArrow=open;endFill=0;" target="DepartmentManager">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
               <mxPoint x="3020" y="1300" />
@@ -359,7 +359,7 @@
         <mxCell id="updatedEdge20-mult-1" connectable="0" parent="updatedEdge20" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=12;fontStyle=1;fontColor=#28766A;labelBackgroundColor=#FFFFFF;" value="1" vertex="1">
           <mxGeometry relative="1" x="0.94" y="13" as="geometry" />
         </mxCell>
-        <mxCell id="updatedEdge19" edge="1" parent="1" source="ViewEmployeesPanel" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;exitPerimeter=0;entryPerimeter=0;jumpStyle=arc;jumpSize=8;strokeWidth=1.5;startSize=9;endSize=9;strokeColor=#A76B2B;endArrow=none;endFill=0;exitX=1.0;exitY=0.25;entryX=0.0;entryY=0.5555555555555556;startArrow=diamond;startFill=0;" target="EmployeeManager">
+        <mxCell id="updatedEdge19" edge="1" parent="1" source="ViewEmployeesPanel" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;exitPerimeter=0;entryPerimeter=0;jumpStyle=arc;jumpSize=8;strokeWidth=1.5;startSize=9;endSize=9;exitX=1.0;exitY=0.25;entryX=0.0;entryY=0.5555555555555556;strokeColor=#28766A;endArrow=open;endFill=0;" target="EmployeeManager">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
               <mxPoint x="2660" y="1200" />
@@ -386,7 +386,7 @@
         <mxCell id="updatedEdge18-mult-1" connectable="0" parent="updatedEdge18" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=12;fontStyle=1;fontColor=#7352A0;labelBackgroundColor=#FFFFFF;" value="1" vertex="1">
           <mxGeometry relative="1" x="0.9821428571428571" y="13" as="geometry" />
         </mxCell>
-        <mxCell id="updatedEdge17" edge="1" parent="1" source="SearchPanel" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;exitPerimeter=0;entryPerimeter=0;jumpStyle=arc;jumpSize=8;strokeWidth=1.5;startSize=9;endSize=9;strokeColor=#A76B2B;endArrow=none;endFill=0;exitX=0.9166666666666666;exitY=0.0;entryX=0.0;entryY=0.1111111111111111;startArrow=diamond;startFill=0;" target="EmployeeManager">
+        <mxCell id="updatedEdge17" edge="1" parent="1" source="SearchPanel" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;exitPerimeter=0;entryPerimeter=0;jumpStyle=arc;jumpSize=8;strokeWidth=1.5;startSize=9;endSize=9;exitX=0.9166666666666666;exitY=0.0;entryX=0.0;entryY=0.1111111111111111;strokeColor=#28766A;endArrow=open;endFill=0;" target="EmployeeManager">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
               <mxPoint x="1700" y="860" />
@@ -413,7 +413,7 @@
         <mxCell id="updatedEdge16-mult-1" connectable="0" parent="updatedEdge16" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=12;fontStyle=1;fontColor=#7352A0;labelBackgroundColor=#FFFFFF;" value="1" vertex="1">
           <mxGeometry relative="1" x="0.9582608695652174" y="13" as="geometry" />
         </mxCell>
-        <mxCell id="updatedEdge15" edge="1" parent="1" source="DepartmentPanel" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;exitPerimeter=0;entryPerimeter=0;jumpStyle=arc;jumpSize=8;strokeWidth=1.5;startSize=9;endSize=9;strokeColor=#A76B2B;endArrow=none;endFill=0;exitX=0.9;exitY=1.0;entryX=0.047619047619047616;entryY=0.0;startArrow=diamond;startFill=0;" target="EmployeeManager">
+        <mxCell id="updatedEdge15" edge="1" parent="1" source="DepartmentPanel" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;exitPerimeter=0;entryPerimeter=0;jumpStyle=arc;jumpSize=8;strokeWidth=1.5;startSize=9;endSize=9;exitX=0.9;exitY=1.0;entryX=0.047619047619047616;entryY=0.0;strokeColor=#28766A;endArrow=open;endFill=0;" target="EmployeeManager">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
               <mxPoint x="2300" y="800" />
@@ -427,7 +427,7 @@
         <mxCell id="updatedEdge15-mult-1" connectable="0" parent="updatedEdge15" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=12;fontStyle=1;fontColor=#28766A;labelBackgroundColor=#FFFFFF;" value="1" vertex="1">
           <mxGeometry relative="1" x="0.9772727272727273" y="13" as="geometry" />
         </mxCell>
-        <mxCell id="updatedEdge14" edge="1" parent="1" source="DepartmentManager" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;exitPerimeter=0;entryPerimeter=0;jumpStyle=arc;jumpSize=8;strokeWidth=1.5;startSize=9;endSize=9;strokeColor=#A76B2B;endArrow=none;endFill=0;exitX=0.9375;exitY=1.0;entryX=0.058823529411764705;entryY=0.0;startArrow=diamond;startFill=0;" target="FileHandler">
+        <mxCell id="updatedEdge14" edge="1" parent="1" source="DepartmentManager" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;exitPerimeter=0;entryPerimeter=0;jumpStyle=arc;jumpSize=8;strokeWidth=1.5;startSize=9;endSize=9;exitX=0.9375;exitY=1.0;entryX=0.058823529411764705;entryY=0.0;strokeColor=#28766A;endArrow=open;endFill=0;" target="FileHandler">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
               <mxPoint x="3740" y="960" />
@@ -441,7 +441,7 @@
         <mxCell id="updatedEdge14-mult-1" connectable="0" parent="updatedEdge14" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=12;fontStyle=1;fontColor=#28766A;labelBackgroundColor=#FFFFFF;" value="1" vertex="1">
           <mxGeometry relative="1" x="0.972972972972973" y="13" as="geometry" />
         </mxCell>
-        <mxCell id="updatedEdge13" edge="1" parent="1" source="EmployeeManager" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;exitPerimeter=0;entryPerimeter=0;jumpStyle=arc;jumpSize=8;strokeWidth=1.5;startSize=9;endSize=9;strokeColor=#A76B2B;endArrow=none;endFill=0;exitX=1.0;exitY=0.05555555555555555;entryX=0.0;entryY=0.5384615384615384;startArrow=diamond;startFill=0;" target="DepartmentManager">
+        <mxCell id="updatedEdge13" edge="1" parent="1" source="EmployeeManager" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;exitPerimeter=0;entryPerimeter=0;jumpStyle=arc;jumpSize=8;strokeWidth=1.5;startSize=9;endSize=9;exitX=1.0;exitY=0.05555555555555555;entryX=0.0;entryY=0.5384615384615384;strokeColor=#28766A;endArrow=open;endFill=0;" target="DepartmentManager">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
               <mxPoint x="3420" y="840" />
@@ -527,7 +527,7 @@
         <mxCell id="updatedEdge7-mult-1" connectable="0" parent="updatedEdge7" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=12;fontStyle=1;fontColor=#7352A0;labelBackgroundColor=#FFFFFF;" value="1" vertex="1">
           <mxGeometry relative="1" x="0.9523809523809523" y="13" as="geometry" />
         </mxCell>
-        <mxCell id="updatedEdge6" edge="1" parent="1" source="EmployeeTableModel" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;exitPerimeter=0;entryPerimeter=0;jumpStyle=arc;jumpSize=8;strokeWidth=1.5;startSize=9;endSize=9;strokeColor=#A76B2B;endArrow=none;endFill=0;exitX=1.0;exitY=0.1111111111111111;entryX=0.0;entryY=0.2222222222222222;startArrow=diamond;startFill=0;" target="EmployeeManager">
+        <mxCell id="updatedEdge6" edge="1" parent="1" source="EmployeeTableModel" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;exitPerimeter=0;entryPerimeter=0;jumpStyle=arc;jumpSize=8;strokeWidth=1.5;startSize=9;endSize=9;exitX=1.0;exitY=0.1111111111111111;entryX=0.0;entryY=0.2222222222222222;strokeColor=#28766A;endArrow=open;endFill=0;" target="EmployeeManager">
           <mxGeometry relative="1" as="geometry">
             <Array as="points" />
           </mxGeometry>
@@ -560,7 +560,7 @@
         <mxCell id="updatedEdge4-mult-1" connectable="0" parent="updatedEdge4" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=12;fontStyle=1;fontColor=#7352A0;labelBackgroundColor=#FFFFFF;" value="1" vertex="1">
           <mxGeometry relative="1" x="0.7428571428571429" y="13" as="geometry" />
         </mxCell>
-        <mxCell id="updatedEdge3" edge="1" parent="1" source="LoginFrame" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;exitPerimeter=0;entryPerimeter=0;jumpStyle=arc;jumpSize=8;strokeWidth=1.5;startSize=9;endSize=9;strokeColor=#A76B2B;endArrow=none;endFill=0;exitX=1.0;exitY=0.8571428571428571;entryX=0.047619047619047616;entryY=0.0;startArrow=diamond;startFill=0;" target="AuthService">
+        <mxCell id="updatedEdge3" edge="1" parent="1" source="LoginFrame" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;exitPerimeter=0;entryPerimeter=0;jumpStyle=arc;jumpSize=8;strokeWidth=1.5;startSize=9;endSize=9;exitX=1.0;exitY=0.8571428571428571;entryX=0.047619047619047616;entryY=0.0;strokeColor=#28766A;endArrow=open;endFill=0;" target="AuthService">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
               <mxPoint x="840" y="1020" />
@@ -589,7 +589,7 @@
             <Array as="points" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="updatedEdge0" edge="1" parent="1" source="MainFrame" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;exitPerimeter=0;entryPerimeter=0;jumpStyle=arc;jumpSize=8;strokeWidth=1.5;startSize=9;endSize=9;strokeColor=#A76B2B;endArrow=none;endFill=0;exitX=0.08333333333333333;exitY=1.0;entryX=0.38095238095238093;entryY=0.0;startArrow=diamond;startFill=0;" target="AuthService">
+        <mxCell id="updatedEdge0" edge="1" parent="1" source="MainFrame" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;exitPerimeter=0;entryPerimeter=0;jumpStyle=arc;jumpSize=8;strokeWidth=1.5;startSize=9;endSize=9;exitX=0.08333333333333333;exitY=1.0;entryX=0.38095238095238093;entryY=0.0;strokeColor=#28766A;endArrow=open;endFill=0;" target="AuthService">
           <mxGeometry relative="1" as="geometry">
             <Array as="points" />
           </mxGeometry>
@@ -672,8 +672,8 @@
         <mxCell id="Validator" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=6;fontSize=11;strokeColor=#515B66;fillColor=#FFF2D8;" value="&lt;div style=&quot;text-align:center;font-size:10px;color:#666&quot;&gt;validation&lt;/div&gt;&lt;div style=&quot;text-align:center;font-weight:bold&quot;&gt;Validator&lt;/div&gt;&lt;hr style=&quot;margin:3px 0&quot;&gt;&lt;u&gt;+requireNotEmpty(value: String, fieldName: String): String&lt;/u&gt;&lt;br&gt;&lt;u&gt;+parseId(text: String): int&lt;/u&gt;&lt;br&gt;&lt;u&gt;+parseAge(text: String): int&lt;/u&gt;&lt;br&gt;&lt;u&gt;+parseNonNegativeDouble(text: String, fieldName: String): double&lt;/u&gt;&lt;br&gt;&lt;u&gt;+requireValidDepartment(name: String, dm: DepartmentManager): String&lt;/u&gt;&lt;br&gt;&lt;u&gt;+requireName(value: String, fieldName: String): String&lt;/u&gt;&lt;br&gt;&lt;u&gt;+requireSupportedType(type: String): String&lt;/u&gt;" vertex="1">
           <mxGeometry height="180" width="480" x="3320" y="1360" as="geometry" />
         </mxCell>
-        <mxCell id="legend" parent="1" style="rounded=0;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fillColor=#FFFFFF;strokeColor=#B0B7C0;fontSize=13;" value="&lt;div style=&quot;font-weight:bold;font-size:14px&quot;&gt;Relationship key&lt;/div&gt;&lt;br&gt;&lt;span style=&quot;color:#275D9B&quot;&gt;△ Inheritance&lt;/span&gt; &amp;nbsp; | &amp;nbsp; &lt;span style=&quot;color:#7352A0&quot;&gt;◆ Composition&lt;/span&gt; &amp;nbsp; | &amp;nbsp; &lt;span style=&quot;color:#A76B2B&quot;&gt;◇ Aggregation&lt;/span&gt; &amp;nbsp; | &amp;nbsp; &lt;span style=&quot;color:#626D7B&quot;&gt;⇢ Dependency&lt;/span&gt;&lt;br&gt;&lt;span style=&quot;font-size:12px&quot;&gt;Multiplicity: 1 = exactly one &amp;nbsp; | &amp;nbsp; 0..* = zero or more&lt;/span&gt;" vertex="1">
-          <mxGeometry height="89" width="840" x="120" y="2220" as="geometry" />
+        <mxCell id="legend" parent="1" style="rounded=0;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fillColor=#FFFFFF;strokeColor=#B0B7C0;fontSize=13;" value="&lt;div style=&quot;font-weight:bold;font-size:14px&quot;&gt;Relationship key&lt;/div&gt;&lt;br&gt;&lt;span style=&quot;color:#275D9B&quot;&gt;△ Inheritance&lt;/span&gt; &amp;nbsp; | &amp;nbsp; &lt;span style=&quot;color:#7352A0&quot;&gt;◆ Composition&lt;/span&gt; &amp;nbsp; | &amp;nbsp; &lt;span style=&quot;color:#A76B2B&quot;&gt;◇ Aggregation&lt;/span&gt; &amp;nbsp; | &amp;nbsp; &lt;span style=&quot;color:#28766A&quot;&gt;→ Association&lt;/span&gt; &amp;nbsp; | &amp;nbsp; &lt;span style=&quot;color:#626D7B&quot;&gt;⇢ Dependency&lt;/span&gt;&lt;br&gt;&lt;span style=&quot;font-size:12px&quot;&gt;Multiplicity: 1 = exactly one &amp;nbsp; | &amp;nbsp; 0..* = zero or more&lt;/span&gt;" vertex="1">
+          <mxGeometry height="89" width="840" x="1820" y="-220" as="geometry" />
         </mxCell>
         <mxCell id="newAggModelEmployee" edge="1" parent="1" source="EmployeeTableModel" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;exitPerimeter=0;entryPerimeter=0;jumpStyle=arc;jumpSize=8;strokeWidth=1.5;startSize=9;endSize=9;strokeColor=#A76B2B;startArrow=diamond;startFill=0;endArrow=none;exitX=0.9473684210526315;exitY=0;entryX=0.75;entryY=0;" target="Employee" value="">
           <mxGeometry relative="1" as="geometry">
@@ -760,6 +760,41 @@
         <mxCell id="dep-FileHandler-Department" edge="1" parent="1" source="FileHandler" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;exitPerimeter=0;entryPerimeter=0;jumpStyle=arc;jumpSize=8;strokeWidth=1.5;startSize=9;endSize=9;strokeColor=#626D7B;endArrow=open;endFill=0;dashed=1;exitX=0.5;exitY=0;entryX=0.5;entryY=1;" target="Department" value="">
           <mxGeometry relative="1" as="geometry">
             <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+      <mxCell id="wISq54FAZ1MlwwFrjEjT-1" edge="1" parent="1" source="UpdateEmployeePanel" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;jumpStyle=arc;jumpSize=8;strokeWidth=1.5;startSize=9;endSize=9;strokeColor=#626D7B;endArrow=open;endFill=0;dashed=1;exitX=1;exitY=0.5;entryX=-0.009;entryY=0.833;entryDx=0;entryDy=0;entryPerimeter=0;exitDx=0;exitDy=0;" target="ValidationException">
+          <mxGeometry relative="1" x="-0.8679" as="geometry">
+            <Array as="points">
+              <mxPoint x="3350" y="1580" />
+              <mxPoint x="3350" y="1610" />
+              <mxPoint x="4050" y="1610" />
+              <mxPoint x="4050" y="1463.3" />
+            </Array>
+            <mxPoint x="1800" y="1580" as="sourcePoint" />
+            <mxPoint x="4240" y="1490" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="wISq54FAZ1MlwwFrjEjT-2" edge="1" parent="1" source="UpdateEmployeePanel" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;jumpStyle=arc;jumpSize=8;strokeWidth=1.5;startSize=9;endSize=9;strokeColor=#626D7B;endArrow=open;endFill=0;dashed=1;exitX=1;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.15384615384615385;entryDx=0;entryDy=0;" target="DepartmentManager">
+          <mxGeometry relative="1" x="-0.9199" as="geometry">
+            <Array as="points">
+              <mxPoint x="1720" y="1670" />
+              <mxPoint x="1810" y="1670" />
+              <mxPoint x="1810" y="1800" />
+              <mxPoint x="3150" y="1800" />
+              <mxPoint x="3150" y="480" />
+            </Array>
+            <mxPoint x="1350" y="1418.16" as="sourcePoint" />
+            <mxPoint x="3450.3199999999997" y="490" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="wISq54FAZ1MlwwFrjEjT-4" edge="1" parent="1" source="EmployeeFormPanel" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;jumpStyle=arc;jumpSize=8;strokeWidth=1.5;startSize=9;endSize=9;strokeColor=#626D7B;endArrow=open;endFill=0;dashed=1;exitX=0.75;exitY=1;exitDx=0;exitDy=0;entryX=0.21428571428571427;entryY=1;entryDx=0;entryDy=0;" target="ValidationException">
+          <mxGeometry relative="1" x="-0.7434" as="geometry">
+            <Array as="points">
+              <mxPoint x="2980" y="1570" />
+              <mxPoint x="4180" y="1570" />
+            </Array>
+            <mxPoint x="3030" y="1560" as="sourcePoint" />
+            <mxPoint x="4180" y="1560" as="targetPoint" />
           </mxGeometry>
         </mxCell>
       </root>

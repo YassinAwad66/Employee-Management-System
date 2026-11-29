@@ -5,7 +5,7 @@ import javax.swing.*;
 import java.util.List;
 import service.*;
 import model.*;
-import gui.ThemeDialog;
+
 public class SearchPanel extends JPanel {
 
     private EmployeeManager employeeManager;
